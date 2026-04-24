@@ -1,0 +1,134 @@
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color:#FFF8E7;
+}
+
+/* Navigation */
+nav{
+    background-color:#1F4E79;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:5px 5px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-right: 30px;
+
+}
+
+nav a:hover{
+    color:#F4B400;
+}
+
+/* Hero */
+header{
+    background-color:#2E8B57;
+    color:white;
+    text-align:center;
+    padding: 300px 20px;
+}
+
+/* Sections */
+section{
+    padding:60px 40px;
+    text-align:center;
+}
+
+section img{
+    width:80%;
+    max-width:500px;
+    margin:20px 0;
+    border-radius:10px;
+}
+
+.colored{
+    background-color: green;
+}
+.colored2{
+    background-color: rgb(179, 158, 44);
+}
+
+/* Food Cards */
+.food-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.food-card{
+    background:white;
+    width:250px;
+    padding:15px;
+    border-radius:10px;
+}
+
+.food-card img{
+    width:100%;
+    border-radius:10px;
+}
+
+/* Footer */
+footer{
+    background-color:#1F4E79;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+.food-card img[src="images/Rwandan-goat-brochettes.jpeg"]{
+    height: 12rem;
+    width: 15rem;
+}
+#about img[src="images/shu-Rwanda-Gisovu-Tea_1075926788-1400x823-1.jpg"]{
+    height: 40rem;
+}
+
+.tour-item{
+    margin-bottom:50px;
+}
+
+.tour-item img{
+    width:80%;
+    max-width:500px;
+    border-radius:10px;
+    margin:20px 0;
+}
+#tourism{
+    background-color:#E3F2FD;
+}
+nav h2{
+    margin-left: 50px;
+}
+/* nav h2 i img{
+    height: 30px;
+    width: 30px;
+} */
+.logo img{
+     
+height: 30px;
+width: 30px;
+margin-left: -30px;
+}
+nav h2{
+    display: flex;
+    gap: 10px;
+}
+#food{
+    padding-bottom: 250px;
+}
+
+
+
